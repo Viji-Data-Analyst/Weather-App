@@ -1,0 +1,34 @@
+{
+  "name": "skycred",
+  "version": "1.0.0",
+  "description": "SkyCred: a credit score for the sky",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node --test tests/*.test.js",
+    "dev:mock": "WEATHER_MOCK=1 vite",
+    "build:demo": "VITE_DEMO=1 vite build --base=./ --outDir dist-demo"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Viji-Data-Analyst/Weather-App.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Viji-Data-Analyst/Weather-App/issues"
+  },
+  "homepage": "https://github.com/Viji-Data-Analyst/Weather-App#readme",
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.7.0",
+    "vite": "^5.4.21"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  }
+}
